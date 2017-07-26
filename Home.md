@@ -1,4 +1,4 @@
-This is a fork of [[Oblomov/wiimote-pad|https://github.com/Oblomov/wiimote-pad]] aimed to support `Atomic Bomberman` game running inside wine on Linux.
+This is a fork of [[Oblomov/wiimote-pad|https://github.com/Oblomov/wiimote-pad]] aimed to support [[Atomic Bomberman|https://en.wikipedia.org/wiki/Atomic_Bomberman]] game running inside wine on Linux.
 
 It is very easy to get it working:
 
